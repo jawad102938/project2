@@ -1,0 +1,35 @@
+MONGODB SETUP - COPY THIS TO .env FILE
+=============================================
+
+Create a file named ".env" in the backend/ folder with this content:
+
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# MongoDB Atlas Connection
+MONGODB_URI=mongodb+srv://22sp014se_db_user:faz5r1zKOvINIzXI@cluster0.lvwqyhq.mongodb.net/mediconnect?retryWrites=true&w=majority
+
+# JWT Configuration
+JWT_SECRET=mediconnect-super-secret-jwt-key-2024-change-this-in-production-faz5r1zKOvINIzXI
+JWT_EXPIRE=7d
+
+# Frontend URL
+FRONTEND_URL=http://localhost:3000
+
+=============================================
+
+HOW TO CREATE .env FILE:
+
+1. In backend/ folder, create new file called ".env" (with the dot at the start)
+2. Copy the content above
+3. Save the file
+4. Restart your backend server
+
+After restart, you should see:
+✅ MongoDB Connected: cluster0.lvwqyhq.mongodb.net
+✅ Database: mediconnect
+
+Instead of:
+⚠️  MONGODB_URI not configured
+
